@@ -2,7 +2,7 @@
 
 ## Lancer l'outil
 
-**Application de bureau (usage normal)** : double-cliquez sur `Planificateur-Satisfactory-0.1.0.exe`. C'est un exe **portable** : un seul fichier, rien à installer, il peut être rangé n'importe où (Bureau, clé USB…). Le démarrage prend quelques secondes (l'exe se décompresse à chaque lancement).
+**Application de bureau (usage normal)** : double-cliquez sur `Planificateur-Satisfactory.exe`. C'est un exe **portable** : un seul fichier, rien à installer, il peut être rangé n'importe où (Bureau, clé USB…). Le démarrage prend quelques secondes (l'exe se décompresse à chaque lancement).
 
 **Dans le navigateur (développement)** : dans un terminal ouvert dans le dossier du projet, tapez `npm run dev`, puis ouvrez http://localhost:5173. Pour arrêter, Ctrl+C dans le terminal. `npm run bureau` fait la même chose mais dans la fenêtre de l'application (avec rechargement automatique), et enregistre déjà dans le dossier des Documents.
 
@@ -11,13 +11,21 @@
 Sur le PC qui a le projet (Node.js installé, `npm install` déjà fait) :
 
 1. Dans un terminal ouvert dans le dossier du projet, tapez `npm run installateur`. La première fois, il télécharge quelques outils (une connexion internet est nécessaire), puis il compte une à deux minutes.
-2. Le fichier obtenu est `release\Planificateur-Satisfactory-0.1.0.exe` (environ 100 Mo). Les autres éléments de `release\` ne servent pas.
+2. Le fichier obtenu est `release\Planificateur-Satisfactory.exe` (environ 98 Mo ; seules les langues français et anglais de Chromium sont gardées pour rester sous la limite de 100 Mo de GitHub). Les autres éléments de `release\` ne servent pas.
+
+### Publier une version sur GitHub
+
+Le code est sur https://github.com/DemoxxMik/planificateur-satisfactory et l'exe est joint à une « Release » (page de téléchargement par version) :
+
+1. Changez `version` dans `package.json` (par exemple `0.2.0`), puis `npm run installateur`.
+2. Enregistrez et envoyez le code : `git commit -am "…"` puis `git push`.
+3. Publiez l'exe : `gh release create v0.2.0 "release/Planificateur-Satisfactory.exe" --title "Version 0.2.0" --notes "Ce qui change…"`.
 
 ### Installer sur les deux PC
 
-1. Copiez l'exe sur chaque PC (clé USB, Discord, Google Drive… ; s'il est trop gros pour la messagerie, compressez-le en .zip ou passez par un partage de fichiers). L'autre joueur n'a besoin ni de Node.js ni du projet.
+1. Téléchargez l'exe : https://github.com/DemoxxMik/planificateur-satisfactory/releases/latest/download/Planificateur-Satisfactory.exe (toujours la dernière version ; si le dépôt est privé, l'autre joueur doit avoir un compte GitHub ajouté comme collaborateur). On peut aussi le copier par clé USB, Discord… L'autre joueur n'a besoin ni de Node.js ni du projet.
 2. Au premier lancement, Windows SmartScreen peut afficher « Windows a protégé votre ordinateur » : l'exe n'est pas signé. Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Un antivirus peut aussi demander confirmation.
-3. Pour une nouvelle version de l'outil : reconstruisez l'exe, puis remplacez l'ancien fichier sur les deux PC. Les usines ne sont pas dans l'exe et restent en place. Les deux joueurs doivent garder la même version (voir le format des fichiers plus bas).
+3. Pour une nouvelle version de l'outil : publiez-la (ci-dessus), puis retéléchargez l'exe avec le même lien et remplacez l'ancien sur les deux PC. Les usines ne sont pas dans l'exe et restent en place. Les deux joueurs doivent garder la même version (voir le format des fichiers plus bas).
 
 ### Où sont enregistrées les usines
 

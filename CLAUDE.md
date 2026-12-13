@@ -28,7 +28,9 @@ Outil en français pour **dessiner soi-même** des plans d'usines Satisfactory, 
 | `npm run lint` | Vérifier le style du code (`src/` et `electron/`). |
 | `npm run build` | Construire la version finale dans `dist/`. |
 | `npm run bureau` | Lancer l'application de bureau en développement (serveur Vite + fenêtre Electron, `electron/lancer-dev.mjs`). |
-| `npm run installateur` | Construire l'exe portable `release/Planificateur-Satisfactory-<version>.exe`. |
+| `npm run installateur` | Construire l'exe portable `release/Planificateur-Satisfactory.exe` (nom fixe pour le lien « dernière version » des Releases GitHub). |
+
+Dépôt : https://github.com/DemoxxMik/planificateur-satisfactory (branche `main`). L'exe n'est pas dans le dépôt : il est joint aux Releases GitHub (`gh release create`, voir `docs/utilisation.md`). Il doit rester sous 100 Mo : seules les langues `fr` et `en-US` de Chromium sont embarquées (`electronLanguages`).
 
 Node.js est dans `C:\Program Files\nodejs`, qui n'est pas toujours dans le PATH des terminaux lancés par l'outil : l'y ajouter au besoin.
 

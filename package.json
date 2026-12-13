@@ -43,11 +43,16 @@
       "electron/preload.cjs",
       "package.json"
     ],
+    "electronLanguages": [
+      "fr",
+      "en-US"
+    ],
+    "compression": "maximum",
     "win": {
       "target": "portable"
     },
     "portable": {
-      "artifactName": "Planificateur-Satisfactory-${version}.exe"
+      "artifactName": "Planificateur-Satisfactory.exe"
     }
   }
 }
