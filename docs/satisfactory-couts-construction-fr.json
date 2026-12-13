@@ -1,0 +1,1524 @@
+{
+ "source": "Fichier fr-FR.json du jeu Satisfactory (recettes du pistolet de construction)",
+ "notes": [
+  "par_element : coût par élément posé.",
+  "par_longueur : coût × arrondi supérieur (longueur en m / metres_par_cout).",
+  "Ligne électrique : 1 câble par 25 m, donné par le fichier. Convoyeurs, convoyeurs verticaux et tuyaux : 1 coût par 2 m, supposé (a_verifier)."
+ ],
+ "couts_construction": [
+  {
+   "id": "Build_AssemblerMk1_C",
+   "nom": "Assembleuse",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 8
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 4
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Blender_C",
+   "nom": "Mélangeur",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_Computer_C",
+     "nom": "Ordinateur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ModularFrameHeavy_C",
+     "nom": "Cadre modulaire lourd",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_AluminumCasing_C",
+     "nom": "Boîtiers en aluminium",
+     "quantite": 50
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConstructorMk1_C",
+   "nom": "Constructeur",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 8
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Converter_C",
+   "nom": "Convertisseur",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_ModularFrameFused_C",
+     "nom": "Cadre modulaire fusionné",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_CoolingSystem_C",
+     "nom": "Système de refroidissement",
+     "quantite": 25
+    },
+    {
+     "objet": "Desc_ModularFrameLightweight_C",
+     "nom": "Unité de contrôle radio",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_SAMFluctuator_C",
+     "nom": "Fluctuateur d'É.M.E.",
+     "quantite": 100
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorAttachmentMerger_C",
+   "nom": "Groupeur de convoyeurs",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorAttachmentMergerPriority_C",
+   "nom": "Groupeur prioritaire",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_ModularFrame_C",
+     "nom": "Cadre modulaire",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_CrystalOscillator_C",
+     "nom": "Oscillateur à cristal",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorAttachmentSplitter_C",
+   "nom": "Répartiteur de convoyeurs",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorAttachmentSplitterProgrammable_C",
+   "nom": "Répartiteur programmable",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_ModularFrameHeavy_C",
+     "nom": "Cadre modulaire lourd",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_Computer_C",
+     "nom": "Ordinateur",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_CircuitBoardHighSpeed_C",
+     "nom": "Contrôleur d'I.A.",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorAttachmentSplitterSmart_C",
+   "nom": "Répartiteur intelligent",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_CircuitBoardHighSpeed_C",
+     "nom": "Contrôleur d'I.A.",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_FoundryMk1_C",
+   "nom": "Fonderie avancée",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_ModularFrame_C",
+     "nom": "Cadre modulaire",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 20
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_GeneratorBiomass_Automated_C",
+   "nom": "Brûleur de biomasse",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 15
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 15
+    },
+    {
+     "objet": "Desc_Wire_C",
+     "nom": "Fil électrique",
+     "quantite": 25
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_GeneratorCoal_C",
+   "nom": "Générateur à charbon",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 30
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_GeneratorFuel_C",
+   "nom": "Générateur à carburant",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 15
+    },
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 15
+    },
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 30
+    },
+    {
+     "objet": "Desc_Rubber_C",
+     "nom": "Caoutchouc",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_HighSpeedWire_C",
+     "nom": "Filactif",
+     "quantite": 50
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_GeneratorNuclear_C",
+   "nom": "Centrale nucléaire",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_ComputerSuper_C",
+     "nom": "Superordinateur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ModularFrameHeavy_C",
+     "nom": "Cadre modulaire lourd",
+     "quantite": 25
+    },
+    {
+     "objet": "Desc_AluminumPlate_C",
+     "nom": "Tôle d'aluminium en alliage Alclad",
+     "quantite": 100
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 200
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 250
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_HadronCollider_C",
+   "nom": "Accélérateur de particules",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_MotorLightweight_C",
+     "nom": "Turbomoteur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ComputerSuper_C",
+     "nom": "Superordinateur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ModularFrameFused_C",
+     "nom": "Cadre modulaire fusionné",
+     "quantite": 25
+    },
+    {
+     "objet": "Desc_CoolingSystem_C",
+     "nom": "Système de refroidissement",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_HighSpeedWire_C",
+     "nom": "Filactif",
+     "quantite": 500
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_IndustrialTank_C",
+   "nom": "Réservoir industriel",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 5
+    },
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 25
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ManufacturerMk1_C",
+   "nom": "Façonneuse",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ModularFrame_C",
+     "nom": "Cadre modulaire",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 50
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_MinerMk1_C",
+   "nom": "Foreuse Mk.1",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "BP_ItemDescriptorPortableMiner_C",
+     "nom": "Foreuse portable",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_MinerMk2_C",
+   "nom": "Foreuse Mk.2",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "BP_ItemDescriptorPortableMiner_C",
+     "nom": "Foreuse portable",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_SteelPipe_C",
+     "nom": "Tuyau en acier",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_ModularFrame_C",
+     "nom": "Cadre modulaire",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_MinerMk3_C",
+   "nom": "Foreuse Mk.3",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "BP_ItemDescriptorPortableMiner_C",
+     "nom": "Foreuse portable",
+     "quantite": 3
+    },
+    {
+     "objet": "Desc_SteelPipe_C",
+     "nom": "Tuyau en acier",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_ComputerSuper_C",
+     "nom": "Superordinateur",
+     "quantite": 5
+    },
+    {
+     "objet": "Desc_ModularFrameFused_C",
+     "nom": "Cadre modulaire fusionné",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_MotorLightweight_C",
+     "nom": "Turbomoteur",
+     "quantite": 3
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_OilPump_C",
+   "nom": "Puit de pétrole",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 15
+    },
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 60
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_OilRefinery_C",
+   "nom": "Raffinerie",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_SteelPipe_C",
+     "nom": "Tuyau en acier",
+     "quantite": 30
+    },
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 20
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Packager_C",
+   "nom": "Conditionneur",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_Rubber_C",
+     "nom": "Caoutchouc",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipeStorageTank_C",
+   "nom": "Réservoir",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_ModularFrame_C",
+     "nom": "Cadre modulaire",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_QuantumEncoder_C",
+   "nom": "Encodeur quantique",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_MotorLightweight_C",
+     "nom": "Turbomoteur",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_ComputerSuper_C",
+     "nom": "Superordinateur",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_CoolingSystem_C",
+     "nom": "Système de refroidissement",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_TimeCrystal_C",
+     "nom": "Cristal temporel",
+     "quantite": 50
+    },
+    {
+     "objet": "Desc_FicsiteMesh_C",
+     "nom": "Trigon en ficsite",
+     "quantite": 100
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_SmelterMk1_C",
+   "nom": "Fonderie",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 5
+    },
+    {
+     "objet": "Desc_Wire_C",
+     "nom": "Fil électrique",
+     "quantite": 8
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_StorageContainerMk1_C",
+   "nom": "Conteneur",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_StorageContainerMk2_C",
+   "nom": "Conteneur industriel",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_SteelPipe_C",
+     "nom": "Tuyau en acier",
+     "quantite": 20
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_WaterPump_C",
+   "nom": "Pompe à eau",
+   "categorie": "batiment",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorBeltMk1_C",
+   "nom": "Convoyeur Mk.1",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorBeltMk2_C",
+   "nom": "Convoyeur Mk.2",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorBeltMk3_C",
+   "nom": "Convoyeur Mk.3",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorBeltMk4_C",
+   "nom": "Convoyeur Mk.4",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorBeltMk5_C",
+   "nom": "Convoyeur Mk.5",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_AluminumPlate_C",
+     "nom": "Tôle d'aluminium en alliage Alclad",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorBeltMk6_C",
+   "nom": "Convoyeur Mk.6",
+   "categorie": "convoyeur",
+   "materiaux": [
+    {
+     "objet": "Desc_FicsiteMesh_C",
+     "nom": "Trigon en ficsite",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_TimeCrystal_C",
+     "nom": "Cristal temporel",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk1_C",
+   "nom": "Convoyeur vertical Mk.1",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk2_C",
+   "nom": "Convoyeur vertical Mk.2",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlateReinforced_C",
+     "nom": "Plaque de fer renforcée",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk3_C",
+   "nom": "Convoyeur vertical Mk.3",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk4_C",
+   "nom": "Convoyeur vertical Mk.4",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlateReinforced_C",
+     "nom": "Poutre en béton armé",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk5_C",
+   "nom": "Convoyeur vertical Mk.5",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_AluminumPlate_C",
+     "nom": "Tôle d'aluminium en alliage Alclad",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorLiftMk6_C",
+   "nom": "Convoyeur vertical Mk.6",
+   "categorie": "convoyeur_vertical",
+   "materiaux": [
+    {
+     "objet": "Desc_FicsiteMesh_C",
+     "nom": "Trigon en ficsite",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_TimeCrystal_C",
+     "nom": "Cristal temporel",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_Pipeline_C",
+   "nom": "Pipeline Mk.1",
+   "categorie": "tuyau",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_Pipeline_NoIndicator_C",
+   "nom": "Pipeline Mk.1 nu",
+   "categorie": "tuyau",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_PipelineMK2_C",
+   "nom": "Pipeline Mk.2",
+   "categorie": "tuyau",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_PipelineMK2_NoIndicator_C",
+   "nom": "Pipeline Mk.2 nu",
+   "categorie": "tuyau",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 2,
+   "a_verifier": true
+  },
+  {
+   "id": "Build_ConveyorCeilingAttachment_C",
+   "nom": "Support de plafond pour convoyeur",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorPole_C",
+   "nom": "Pylône de convoyeur",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_ConveyorPoleStackable_C",
+   "nom": "Pylône de convoyeur empilable",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_FoundationPassthrough_Lift_C",
+   "nom": "Passage de sol pour convoyeurs verticaux",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_FoundationPassthrough_Pipe_C",
+   "nom": "Passage de sol pour pipelines",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipelineJunction_Cross_C",
+   "nom": "Jonction de pipeline",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipelineJunction_T_C",
+   "nom": "Jonction en T de pipeline",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipelinePump_C",
+   "nom": "Pompe de Pipeline Mk.1",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_CopperSheet_C",
+     "nom": "Tôle de cuivre",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Rotor_C",
+     "nom": "Rotor",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipelinePumpMk2_C",
+   "nom": "Pompe de Pipeline Mk.2",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_ModularFrameHeavy_C",
+     "nom": "Cadre modulaire lourd",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_Motor_C",
+     "nom": "Moteur",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Plastic_C",
+     "nom": "Plastique",
+     "quantite": 10
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipelineSupport_C",
+   "nom": "Support de pipeline",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PipeSupportStackable_C",
+   "nom": "Support de pipeline empilable",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_IronPlate_C",
+     "nom": "Plaque de fer",
+     "quantite": 4
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Valve_C",
+   "nom": "Valve",
+   "categorie": "logistique",
+   "materiaux": [
+    {
+     "objet": "Desc_Rubber_C",
+     "nom": "Caoutchouc",
+     "quantite": 4
+    },
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 4
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PowerLine_C",
+   "nom": "Ligne électrique",
+   "categorie": "electricite",
+   "materiaux": [
+    {
+     "objet": "Desc_Cable_C",
+     "nom": "Câble",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_longueur",
+   "metres_par_cout": 25
+  },
+  {
+   "id": "Build_PowerPoleMk1_C",
+   "nom": "Poteau électrique Mk.1",
+   "categorie": "electricite",
+   "materiaux": [
+    {
+     "objet": "Desc_Wire_C",
+     "nom": "Fil électrique",
+     "quantite": 3
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 1
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 1
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PowerPoleMk2_C",
+   "nom": "Poteau électrique Mk.2",
+   "categorie": "electricite",
+   "materiaux": [
+    {
+     "objet": "Desc_HighSpeedWire_C",
+     "nom": "Filactif",
+     "quantite": 6
+    },
+    {
+     "objet": "Desc_IronRod_C",
+     "nom": "Barre de fer",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 2
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PowerPoleMk3_C",
+   "nom": "Poteau électrique Mk.3",
+   "categorie": "electricite",
+   "materiaux": [
+    {
+     "objet": "Desc_HighSpeedConnector_C",
+     "nom": "Connecteur haute vitesse",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_SteelPipe_C",
+     "nom": "Tuyau en acier",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Rubber_C",
+     "nom": "Caoutchouc",
+     "quantite": 3
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_PowerTower_C",
+   "nom": "Pylône électrique",
+   "categorie": "electricite",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 10
+    },
+    {
+     "objet": "Desc_Wire_C",
+     "nom": "Fil électrique",
+     "quantite": 20
+    },
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 20
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_8x1_01_C",
+   "nom": "Fondation (1 m)",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_8x2_01_C",
+   "nom": "Fondation (2 m)",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_8x4_01_C",
+   "nom": "Fondation (4 m)",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Asphalt_8x1_C",
+   "nom": "Fondation (1 m) – asphalte",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Asphalt_8x2_C",
+   "nom": "Fondation (2 m) – asphalte",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Asphalt_8x4_C",
+   "nom": "Fondation (4 m) – asphalte",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Concrete_8x1_C",
+   "nom": "Fondation (1 m) – béton",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Concrete_8x2_C",
+   "nom": "Fondation (2 m) – béton",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Concrete_8x4_C",
+   "nom": "Fondation (4 m) – béton",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_ConcretePolished_8x1_C",
+   "nom": "Fondation (1 m) – béton poli",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Frame_01_C",
+   "nom": "Cadre de fondation métallique",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Metal_8x1_C",
+   "nom": "Fondation (1 m) – métal",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Metal_8x2_C",
+   "nom": "Fondation (2 m) – métal",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_Foundation_Metal_8x4_C",
+   "nom": "Fondation (4 m) – métal",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  },
+  {
+   "id": "Build_FoundationGlass_01_C",
+   "nom": "Fondation en verre",
+   "categorie": "fondation",
+   "materiaux": [
+    {
+     "objet": "Desc_SteelPlate_C",
+     "nom": "Poutre en acier",
+     "quantite": 2
+    },
+    {
+     "objet": "Desc_Cement_C",
+     "nom": "Béton",
+     "quantite": 5
+    }
+   ],
+   "unite": "par_element"
+  }
+ ]
+}

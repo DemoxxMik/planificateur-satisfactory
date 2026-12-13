@@ -1,0 +1,53 @@
+{
+  "name": "planificateur-satisfactory",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Planificateur d'usines Satisfactory à dessiner soi-même",
+  "author": "Planificateur Satisfactory",
+  "main": "electron/principal.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc && tsc -p tsconfig.electron.json",
+    "lint": "oxlint src electron",
+    "bureau": "node electron/lancer-dev.mjs",
+    "installateur": "npm run build && electron-builder --win portable"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@xyflow/react": "^13.1.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "oxlint": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "zustand": "^5.1.0"
+  },
+  "build": {
+    "appId": "fr.planificateur.satisfactory",
+    "productName": "Planificateur Satisfactory",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/principal.cjs",
+      "electron/preload.cjs",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "Planificateur-Satisfactory-${version}.exe"
+    }
+  }
+}
